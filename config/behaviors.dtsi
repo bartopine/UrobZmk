@@ -136,6 +136,11 @@ SIMPLE_MORPH(rh2_tap, SFT, &rh2_inner, &kp CAPSLOCK)
 ZMK_HOLD_TAP(rh2_ht, bindings = <&mo>, <&rh2_tap>; flavor = "balanced";
              tapping-term-ms = <200>; quick-tap-ms = <QUICK_TAP_MS>;)
 
+// Clear the current BT profile only after a ~1 s hold; a tap or a roll does nothing.
+ZMK_MACRO(bt_clr_m, bindings = <&bt BT_CLR>;)
+ZMK_HOLD_TAP(bt_clr_hold, bindings = <&bt_clr_m>, <&none>; flavor = "tap-preferred";
+             tapping-term-ms = <1000>;)
+
 // Exits a locked FN layer and passes Esc through.
 ZMK_MACRO(esc_fn, bindings = <&tog FN &kp ESC>;)
 

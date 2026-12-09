@@ -38,6 +38,7 @@ ZMK_LEADER_SEQUENCE(fr_oe,            &uc UC_FR_OE,            L O)     // œ/Œ
 #ifdef CONFIG_WIRELESS
 ZMK_LEADER_SEQUENCE(usb,        &out OUT_USB,   U S B)
 ZMK_LEADER_SEQUENCE(ble,        &out OUT_BLE,   B L E)
+ZMK_LEADER_SEQUENCE(bt_clr_all, &bt BT_CLR_ALL, B T C L R)  // forget every pairing
 #endif // CONFIG_WIRELESS
 ZMK_LEADER_SEQUENCE(reset,      &sys_reset,     R E S E T)
 ZMK_LEADER_SEQUENCE(boot,       &bootloader,    B O O T)

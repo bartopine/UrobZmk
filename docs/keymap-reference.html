@@ -55,13 +55,12 @@
 
   /* Layer colors */
   .layer-def h2 { background: #1f6feb22; color: var(--accent-blue); border: 1px solid #1f6feb44; }
-  .layer-col h2 { background: #39d35322; color: var(--accent-teal); border: 1px solid #39d35344; }
   .layer-nav h2 { background: #3fb95022; color: var(--accent-green); border: 1px solid #3fb95044; }
   .layer-fn h2 { background: #bc8cff22; color: var(--accent-purple); border: 1px solid #bc8cff44; }
   .layer-num h2 { background: #d2992222; color: var(--accent-orange); border: 1px solid #d2992244; }
   .layer-med h2 { background: #f8514922; color: var(--accent-red); border: 1px solid #f8514944; }
-  .layer-mouse h2 { background: #f778ba22; color: var(--accent-pink); border: 1px solid #f778ba44; }
-  .layer-game h2 { background: #6e768122; color: var(--accent-gray); border: 1px solid #6e768144; }
+  .layer-herdr h2 { background: #f778ba22; color: var(--accent-pink); border: 1px solid #f778ba44; }
+  .layer-hdnum h2 { background: #6e768122; color: var(--accent-gray); border: 1px solid #6e768144; }
 
   /* Keyboard layout */
   .keyboard {
@@ -226,7 +225,7 @@
 <body>
 
 <h1>Corne 42-Key Keymap <span>// ZMK Firmware Reference Card</span></h1>
-<p class="subtitle">Colemak-DH default | Home-Row Mods | 8 Layers | 27 Combos | Leader Key (French Accents)</p>
+<p class="subtitle">Colemak-DH default | Home-Row Mods | 7 Layers | 28 Combos | Leader Key (French Accents)</p>
 
 <div class="legend">
   <div class="legend-item"><div class="legend-swatch" style="background:var(--hrm-bg);border-color:#1f6feb33"></div> Home-Row Mod</div>
@@ -243,7 +242,7 @@
 <div class="layer-section layer-def">
   <h2>Layer 0: Colemak-DH (Default)</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key"><div class="main">Q</div></div>
     <div class="key"><div class="main">W</div></div>
     <div class="key"><div class="main">F</div></div>
@@ -254,26 +253,26 @@
     <div class="key"><div class="main">L</div></div>
     <div class="key"><div class="main">U</div></div>
     <div class="key"><div class="main">Y</div></div>
-    <div class="key"><div class="main">'</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key"><div class="main">&#x27;</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key hrm"><div class="main">A</div><div class="mod">GUI</div></div>
-    <div class="key hrm"><div class="main">R</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">S</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">T</div><div class="mod">CTRL</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">A</div><div class="mod">Gui</div></div>
+    <div class="key"><div class="main">R</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">S</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">T</div><div class="mod">Ctl</div></div>
     <div class="key"><div class="main">G</div></div>
     <div class="split-gap"></div>
     <div class="key"><div class="main">M</div></div>
-    <div class="key hrm"><div class="main">N</div><div class="mod">CTRL</div></div>
-    <div class="key hrm"><div class="main">E</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">I</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">O</div><div class="mod">GUI</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key"><div class="main">N</div><div class="mod">Ctl</div></div>
+    <div class="key"><div class="main">E</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">I</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">O</div><div class="mod">Gui</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key"><div class="main">Z</div></div>
     <div class="key"><div class="main">X</div></div>
     <div class="key"><div class="main">C</div></div>
@@ -282,120 +281,59 @@
     <div class="split-gap"></div>
     <div class="key"><div class="main">K</div></div>
     <div class="key"><div class="main">H</div></div>
-    <div class="key"><div class="main">,</div><div class="shift-tap">; &lt;</div></div>
-    <div class="key"><div class="main">.</div><div class="shift-tap">: &gt;</div></div>
-    <div class="key"><div class="main">?</div><div class="shift-tap">!</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key"><div class="main">, ; &lt;</div></div>
+    <div class="key"><div class="main">. : &gt;</div></div>
+    <div class="key"><div class="main">? !</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
-    <div class="key thumb special"><div class="main">Leader</div><div class="shift-tap">Shift+Ldr</div><div class="sub">accents</div></div>
-    <div class="key thumb special"><div class="main">Tmux</div><div class="shift-tap">SmartNum</div><div class="hold">hold: NUM</div></div>
-    <div class="key thumb special"><div class="main">Space</div><div class="shift-tap">.+Spc+Shift</div><div class="hold">hold: NAV</div></div>
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
+    <div class="key thumb special"><div class="main">Leader</div><div class="hold">hold: NUM</div></div>
+    <div class="key thumb special"><div class="main">Space</div><div class="hold">hold: NAV</div></div>
     <div class="split-gap"></div>
-    <div class="key thumb special"><div class="main">Return</div><div class="hold">hold: FN</div></div>
+    <div class="key thumb special"><div class="main">Enter</div><div class="hold">hold: HERDR</div></div>
     <div class="key thumb special"><div class="main">Bspc</div><div class="shift-tap">Del</div></div>
-    <div class="key thumb special"><div class="main">sl Game</div><div class="shift-tap">tog FN</div><div class="hold">hold: GAME</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 1: QWERTY (AMUTATED) -->
-<!-- ============================================ -->
-<div class="layer-section layer-col">
-  <h2>Layer 1: QWERTY / Amutated (Toggle)</h2>
-  <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
-    <div class="key"><div class="main">Q</div></div>
-    <div class="key"><div class="main">W</div></div>
-    <div class="key"><div class="main">E</div></div>
-    <div class="key"><div class="main">R</div></div>
-    <div class="key"><div class="main">T</div></div>
-    <div class="split-gap"></div>
-    <div class="key"><div class="main">Y</div></div>
-    <div class="key"><div class="main">U</div></div>
-    <div class="key"><div class="main">I</div></div>
-    <div class="key"><div class="main">O</div></div>
-    <div class="key"><div class="main">P</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
-  </div>
-  <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key hrm"><div class="main">A</div><div class="mod">GUI</div></div>
-    <div class="key hrm"><div class="main">S</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">D</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">F</div><div class="mod">CTRL</div></div>
-    <div class="key"><div class="main">G</div></div>
-    <div class="split-gap"></div>
-    <div class="key"><div class="main">H</div></div>
-    <div class="key hrm"><div class="main">J</div><div class="mod">CTRL</div></div>
-    <div class="key hrm"><div class="main">K</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">L</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">'</div><div class="mod">GUI</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
-  </div>
-  <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
-    <div class="key"><div class="main">Z</div></div>
-    <div class="key"><div class="main">X</div></div>
-    <div class="key"><div class="main">C</div></div>
-    <div class="key"><div class="main">V</div></div>
-    <div class="key"><div class="main">B</div></div>
-    <div class="split-gap"></div>
-    <div class="key"><div class="main">N</div></div>
-    <div class="key"><div class="main">M</div></div>
-    <div class="key"><div class="main">,</div><div class="shift-tap">; &lt;</div></div>
-    <div class="key"><div class="main">.</div><div class="shift-tap">: &gt;</div></div>
-    <div class="key"><div class="main">?</div><div class="shift-tap">!</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
-  </div>
-  <div class="thumb-row">
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="split-gap"></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-  </div>
-</div>
-
-<!-- ============================================ -->
-<!-- LAYER 2: NAV -->
+<!-- LAYER 1: NAV -->
 <!-- ============================================ -->
 <div class="layer-section layer-nav">
-  <h2>Layer 2: Navigation (hold Space)</h2>
+  <h2>Layer 1: Navigation (hold Space on LH0)</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
-    <div class="key"><div class="main">Alt+F4</div><div class="sub">close win</div></div>
-    <div class="key"><div class="main">Ctrl+W</div><div class="sub">close tab</div></div>
-    <div class="key"><div class="main">Win+E</div><div class="sub">explorer</div></div>
-    <div class="key"><div class="main">F2</div><div class="sub">rename</div></div>
-    <div class="key"><div class="main">Ctrl+T</div><div class="sub">new tab</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">Quit</div></div>
+    <div class="key"><div class="main">CloseTab</div></div>
+    <div class="key"><div class="main">Explor</div></div>
+    <div class="key"><div class="main">Rename</div></div>
+    <div class="key"><div class="main">NewTab</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">Alt+&larr;</div><div class="sub">KOM left</div></div>
-    <div class="key"><div class="main">Alt+&darr;</div><div class="sub">KOM down</div></div>
-    <div class="key"><div class="main">Alt+&uarr;</div><div class="sub">KOM up</div></div>
-    <div class="key"><div class="main">Alt+&rarr;</div><div class="sub">KOM right</div></div>
-    <div class="key"><div class="main">Alt+End</div><div class="sub">KOM cycle</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key"><div class="main">◀</div></div>
+    <div class="key"><div class="main">▼</div></div>
+    <div class="key"><div class="main">▲</div></div>
+    <div class="key"><div class="main">▶</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key"><div class="main">GUI</div></div>
-    <div class="key"><div class="main">sk ALT</div><div class="sub">sticky</div></div>
-    <div class="key hrm"><div class="main">DEL</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">Find</div><div class="mod">CTRL</div><div class="sub">Ctrl+F</div></div>
-    <div class="key"><div class="main">Swapper</div><div class="sub">Alt+Tab</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">Gui</div></div>
+    <div class="key"><div class="main">Alt</div><div class="hold">hold: sticky</div></div>
+    <div class="key"><div class="main">Del</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">Find</div><div class="mod">Ctl</div></div>
+    <div class="key"><div class="main">Swap</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">&larr;</div><div class="hold">long: Home</div></div>
-    <div class="key"><div class="main">&darr;</div><div class="hold">long: EoD</div></div>
-    <div class="key"><div class="main">&uarr;</div><div class="hold">long: BoD</div></div>
-    <div class="key"><div class="main">&rarr;</div><div class="hold">long: End</div></div>
-    <div class="key"><div class="main">Jumper</div><div class="sub">G+C+A+S+J</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key"><div class="main">←</div></div>
+    <div class="key"><div class="main">↓</div></div>
+    <div class="key"><div class="main">↑</div></div>
+    <div class="key"><div class="main">→</div></div>
+    <div class="key"><div class="main">Jump</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
@@ -407,26 +345,26 @@
     <div class="key"><div class="main">PgUp</div></div>
     <div class="key"><div class="main">PgDn</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb"><div class="main">Cancel</div><div class="sub">exit auto-layers</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">Cancel</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 3: FN -->
+<!-- LAYER 2: FN -->
 <!-- ============================================ -->
 <div class="layer-section layer-fn">
-  <h2>Layer 3: Function Keys (hold Return)</h2>
+  <h2>Layer 2: Function Keys (hold RH2)</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key"><div class="main">F12</div></div>
     <div class="key"><div class="main">F7</div></div>
     <div class="key"><div class="main">F8</div></div>
@@ -438,14 +376,14 @@
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key hrm"><div class="main">F11</div><div class="mod">GUI</div></div>
-    <div class="key hrm"><div class="main">F4</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">F5</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">F6</div><div class="mod">CTRL</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">F11</div><div class="mod">Gui</div></div>
+    <div class="key"><div class="main">F4</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">F5</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">F6</div><div class="mod">Ctl</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key trans"><div class="main">trans</div></div>
@@ -453,10 +391,10 @@
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key"><div class="main">F10</div></div>
     <div class="key"><div class="main">F1</div></div>
     <div class="key"><div class="main">F2</div></div>
@@ -468,26 +406,26 @@
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 4: NUM -->
+<!-- LAYER 3: NUM -->
 <!-- ============================================ -->
 <div class="layer-section layer-num">
-  <h2>Layer 4: Numbers (hold LH1 or SmartNum)</h2>
+  <h2>Layer 3: Numbers (hold Leader on LH1)</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key"><div class="main">7</div></div>
     <div class="key"><div class="main">8</div></div>
@@ -499,25 +437,25 @@
     <div class="key"><div class="main">8</div></div>
     <div class="key"><div class="main">9</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key hrm"><div class="main">0</div><div class="mod">GUI</div></div>
-    <div class="key hrm"><div class="main">4</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">5</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">6</div><div class="mod">CTRL</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">0</div><div class="mod">Gui</div></div>
+    <div class="key"><div class="main">4</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">5</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">6</div><div class="mod">Ctl</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
+    <div class="key"><div class="main">0</div><div class="mod">Gui</div></div>
+    <div class="key"><div class="main">4</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">5</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">6</div><div class="mod">Ctl</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key hrm"><div class="main">4</div><div class="mod">CTRL</div></div>
-    <div class="key hrm"><div class="main">5</div><div class="mod">SHIFT</div></div>
-    <div class="key hrm"><div class="main">6</div><div class="mod">ALT</div></div>
-    <div class="key hrm"><div class="main">0</div><div class="mod">GUI</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key"><div class="main">1</div></div>
     <div class="key"><div class="main">2</div></div>
@@ -529,60 +467,60 @@
     <div class="key"><div class="main">2</div></div>
     <div class="key"><div class="main">3</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 5: MEDIA -->
+<!-- LAYER 4: MEDIA -->
 <!-- ============================================ -->
 <div class="layer-section layer-med">
-  <h2>Layer 5: Media & Bluetooth (sticky from LT5)</h2>
+  <h2>Layer 4: Media &amp; Bluetooth (hold LH2)</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
-    <div class="key"><div class="main">BT 0</div></div>
-    <div class="key"><div class="main">BT 1</div></div>
-    <div class="key"><div class="main">BT 2</div></div>
-    <div class="key"><div class="main">BT 3</div></div>
-    <div class="key"><div class="main">BT CLR</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">Exit</div></div>
+    <div class="key"><div class="main">USB</div></div>
+    <div class="key"><div class="main">BLE</div></div>
+    <div class="key"><div class="main">OutTog</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">BT 0</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+  </div>
+  <div class="row">
+    <div class="key outer"><div class="main">&mdash;</div></div>
     <div class="key"><div class="main">BT 1</div></div>
     <div class="key"><div class="main">BT 2</div></div>
     <div class="key"><div class="main">BT 3</div></div>
     <div class="key"><div class="main">BT 4</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
-  </div>
-  <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key"><div class="main">Prev</div></div>
-    <div class="key"><div class="main">Vol+</div></div>
-    <div class="key"><div class="main">Vol-</div></div>
-    <div class="key"><div class="main">Next</div></div>
+    <div class="key"><div class="main">BT 5</div></div>
     <div class="split-gap"></div>
     <div class="key"><div class="main">Prev</div></div>
-    <div class="key"><div class="main">Vol-</div></div>
+    <div class="key"><div class="main">Vol−</div></div>
     <div class="key"><div class="main">Vol+</div></div>
     <div class="key"><div class="main">Next</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
-    <div class="key" style="border-color:var(--accent-red)"><div class="main">Boot</div><div class="sub">bootloader</div></div>
-    <div class="key" style="border-color:var(--accent-orange)"><div class="main">Reset</div><div class="sub">sys reset</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">Boot</div></div>
+    <div class="key"><div class="main">Reset</div></div>
+    <div class="key"><div class="main">BT Clr</div></div>
+    <div class="key"><div class="main">ClrAll</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key trans"><div class="main">trans</div></div>
@@ -590,138 +528,138 @@
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb"><div class="main">Mute</div></div>
-    <div class="key thumb"><div class="main">Play</div></div>
+    <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key thumb"><div class="main">Play</div></div>
-    <div class="key thumb"><div class="main">Mute</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">Play</div></div>
+    <div class="key thumb special"><div class="main">Mute</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 6: MOUSE -->
+<!-- LAYER 5: HERDR -->
 <!-- ============================================ -->
-<div class="layer-section layer-mouse">
-  <h2>Layer 6: Mouse (tri-state from RB5)</h2>
+<div class="layer-section layer-herdr">
+  <h2>Layer 5: Herdr (hold RH0) — prefixes every key with C-b</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">C-b q</div></div>
+    <div class="key"><div class="main">C-b w</div></div>
+    <div class="key"><div class="main">C-b f</div></div>
+    <div class="key"><div class="main">C-b p</div></div>
+    <div class="key"><div class="main">C-b b</div></div>
     <div class="split-gap"></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key"><div class="main">C-b j</div></div>
+    <div class="key"><div class="main">C-b l</div></div>
+    <div class="key"><div class="main">C-b u</div></div>
+    <div class="key"><div class="main">C-b y</div></div>
+    <div class="key"><div class="main">C-b &#x27;</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">C-b a</div><div class="mod">Gui</div></div>
+    <div class="key"><div class="main">C-b r</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">C-b s</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">C-b t</div><div class="mod">Ctl</div></div>
+    <div class="key"><div class="main">C-b g</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">&larr;</div><div class="sub">mouse</div></div>
-    <div class="key"><div class="main">&darr;</div><div class="sub">mouse</div></div>
-    <div class="key"><div class="main">&uarr;</div><div class="sub">mouse</div></div>
-    <div class="key"><div class="main">&rarr;</div><div class="sub">mouse</div></div>
-    <div class="key"><div class="main">WH &rarr;</div><div class="sub">scroll</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key"><div class="main">C-b m</div></div>
+    <div class="key"><div class="main">C-b n</div><div class="mod">Ctl</div></div>
+    <div class="key"><div class="main">C-b e</div><div class="mod">Sft</div></div>
+    <div class="key"><div class="main">C-b i</div><div class="mod">Alt</div></div>
+    <div class="key"><div class="main">C-b o</div><div class="mod">Gui</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">C-b z</div></div>
+    <div class="key"><div class="main">C-b x</div></div>
+    <div class="key"><div class="main">C-b c</div></div>
+    <div class="key"><div class="main">C-b d</div></div>
+    <div class="key"><div class="main">C-b v</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">WH &larr;</div><div class="sub">scroll</div></div>
-    <div class="key"><div class="main">LClick</div></div>
-    <div class="key"><div class="main">MClick</div></div>
-    <div class="key"><div class="main">RClick</div></div>
-    <div class="key trans"><div class="main">trans</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key"><div class="main">C-b k</div></div>
+    <div class="key"><div class="main">C-b h</div></div>
+    <div class="key"><div class="main">C-b ,</div></div>
+    <div class="key"><div class="main">C-b .</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
-    <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key thumb"><div class="main">WH &uarr;</div><div class="sub">scroll up</div></div>
-    <div class="key thumb"><div class="main">WH &darr;</div><div class="sub">scroll dn</div></div>
+    <div class="key thumb special"><div class="main">HERDR</div><div class="hold">hold: held</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
 <!-- ============================================ -->
-<!-- LAYER 7: GAME -->
+<!-- LAYER 6: HERDR+NUM -->
 <!-- ============================================ -->
-<div class="layer-section layer-game">
-  <h2>Layer 7: Game / Bare (sl from RH2 tap, mo from RH2 hold)</h2>
+<div class="layer-section layer-hdnum">
+  <h2>Layer 6: Herdr + Num (hold LH1 and RH0) — prefixed digits</h2>
   <div class="row">
-    <div class="key outer"><div class="main">MED</div><div class="sub">sticky layer</div></div>
-    <div class="key"><div class="main">Q</div></div>
-    <div class="key"><div class="main">W</div></div>
-    <div class="key"><div class="main">F</div></div>
-    <div class="key"><div class="main">P</div></div>
-    <div class="key"><div class="main">B</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key"><div class="main">C-b 7</div></div>
+    <div class="key"><div class="main">C-b 8</div></div>
+    <div class="key"><div class="main">C-b 9</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">J</div></div>
-    <div class="key"><div class="main">L</div></div>
-    <div class="key"><div class="main">U</div></div>
-    <div class="key"><div class="main">Y</div></div>
-    <div class="key"><div class="main">'</div></div>
-    <div class="key outer"><div class="main">Pass</div><div class="sub">C+A+S+P</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key"><div class="main">C-b 7</div></div>
+    <div class="key"><div class="main">C-b 8</div></div>
+    <div class="key"><div class="main">C-b 9</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">Launch</div><div class="sub">C+A+S+Spc</div></div>
-    <div class="key"><div class="main">A</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">R</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">S</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">T</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">G</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">C-b 0</div></div>
+    <div class="key"><div class="main">C-b 4</div></div>
+    <div class="key"><div class="main">C-b 5</div></div>
+    <div class="key"><div class="main">C-b 6</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">M</div></div>
-    <div class="key"><div class="main">N</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">E</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">I</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">O</div><div class="sub">plain</div></div>
-    <div class="key outer"><div class="main">Clip</div><div class="sub">C+A+S+C</div></div>
+    <div class="key"><div class="main">C-b 0</div></div>
+    <div class="key"><div class="main">C-b 4</div></div>
+    <div class="key"><div class="main">C-b 5</div></div>
+    <div class="key"><div class="main">C-b 6</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="row">
-    <div class="key outer"><div class="main">tog</div><div class="sub">QWERTY</div></div>
-    <div class="key"><div class="main">Z</div></div>
-    <div class="key"><div class="main">X</div></div>
-    <div class="key"><div class="main">C</div></div>
-    <div class="key"><div class="main">D</div></div>
-    <div class="key"><div class="main">V</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key"><div class="main">C-b 1</div></div>
+    <div class="key"><div class="main">C-b 2</div></div>
+    <div class="key"><div class="main">C-b 3</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
-    <div class="key"><div class="main">K</div></div>
-    <div class="key"><div class="main">H</div></div>
-    <div class="key"><div class="main">,</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">.</div><div class="sub">plain</div></div>
-    <div class="key"><div class="main">/</div><div class="sub">plain</div></div>
-    <div class="key outer"><div class="main">Mouse</div><div class="sub">tri-state</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key"><div class="main">C-b 1</div></div>
+    <div class="key"><div class="main">C-b 2</div></div>
+    <div class="key"><div class="main">C-b 3</div></div>
+    <div class="key trans"><div class="main">trans</div></div>
+    <div class="key outer"><div class="main">&mdash;</div></div>
   </div>
   <div class="thumb-row">
+    <div class="key thumb special" title="Ctrl: Linux unicode input | Ctrl+Shift: WinCompose unicode input"><div class="main">Launch</div><div class="hold">hold: Media</div></div>
+    <div class="key thumb special"><div class="main">NUM</div><div class="hold">hold: held</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb trans"><div class="main">trans</div></div>
-    <div class="key thumb"><div class="main">Space</div><div class="sub">plain</div></div>
     <div class="split-gap"></div>
-    <div class="key thumb"><div class="main">Return</div><div class="sub">plain</div></div>
-    <div class="key thumb"><div class="main">Bspc</div><div class="sub">plain</div></div>
+    <div class="key thumb special"><div class="main">HERDR</div><div class="hold">hold: held</div></div>
     <div class="key thumb trans"><div class="main">trans</div></div>
+    <div class="key thumb special"><div class="main">CapsWd</div><div class="shift-tap">Caps</div><div class="hold">hold: FN</div></div>
   </div>
 </div>
 
@@ -729,19 +667,20 @@
 <!-- COMBOS -->
 <!-- ============================================ -->
 <div style="margin-top: 32px;">
-  <h2 style="background: var(--card); color: var(--accent-blue); border: 1px solid var(--border); display: inline-block; padding: 6px 12px; border-radius: 6px;">Combos (27 total)</h2>
+  <h2 style="background: var(--card); color: var(--accent-blue); border: 1px solid var(--border); display: inline-block; padding: 6px 12px; border-radius: 6px;">Combos (28 total)</h2>
   <p style="color: var(--text-dim); margin: 8px 0 12px; font-size: 11px;">Press two keys simultaneously. Position names reference Colemak-DH layout.</p>
 
   <div class="grid-2col">
     <div class="card">
       <h3>Horizontal Combos - Left Hand</h3>
       <div class="combo-grid">
-        <div class="combo-item"><span class="combo-keys">P + F</span><span class="combo-result">CAPS/Word</span><span class="combo-layers">all</span></div>
-        <div class="combo-item"><span class="combo-keys">T + S</span><span class="combo-result">ESC</span><span class="combo-layers">all</span></div>
-        <div class="combo-item"><span class="combo-keys">S + R</span><span class="combo-result">TAB</span><span class="combo-layers">D N C</span></div>
-        <div class="combo-item"><span class="combo-keys">D + V</span><span class="combo-result">Cut</span><span class="combo-layers">all</span></div>
-        <div class="combo-item"><span class="combo-keys">D + C</span><span class="combo-result">Copy</span><span class="combo-layers">all</span></div>
-        <div class="combo-item"><span class="combo-keys">C + X</span><span class="combo-result">Paste</span><span class="combo-layers">all</span></div>
+        <div class="combo-item"><span class="combo-keys">T + R</span><span class="combo-result">Enter</span><span class="combo-layers">D N V</span></div>
+        <div class="combo-item"><span class="combo-keys">R + S</span><span class="combo-result">ESC</span><span class="combo-layers">all</span></div>
+        <div class="combo-item"><span class="combo-keys">S + T</span><span class="combo-result">TAB</span><span class="combo-layers">D N C</span></div>
+        <div class="combo-item"><span class="combo-keys">X + D</span><span class="combo-result">Cut</span><span class="combo-layers">all</span></div>
+        <div class="combo-item"><span class="combo-keys">X + C</span><span class="combo-result">Copy</span><span class="combo-layers">all</span></div>
+        <div class="combo-item"><span class="combo-keys">C + D</span><span class="combo-result">Paste</span><span class="combo-layers">all</span></div>
+        <div class="combo-item"><span class="combo-keys">R + S</span><span class="combo-result">Exit FN lock + Esc</span><span class="combo-layers">FN</span></div>
       </div>
     </div>
     <div class="card">
@@ -749,8 +688,6 @@
       <div class="combo-grid">
         <div class="combo-item"><span class="combo-keys">U + Y</span><span class="combo-result">Bspc</span><span class="combo-layers">D N C</span></div>
         <div class="combo-item"><span class="combo-keys">L + U</span><span class="combo-result">Del</span><span class="combo-layers">D N C</span></div>
-        <div class="combo-item"><span class="combo-keys">L + U</span><span class="combo-result">KOM MvL</span><span class="combo-layers">NAV</span></div>
-        <div class="combo-item"><span class="combo-keys">U + Y</span><span class="combo-result">KOM MvR</span><span class="combo-layers">NAV</span></div>
         <div class="combo-item"><span class="combo-keys">N + E</span><span class="combo-result">( _</span><span class="combo-layers">D N C</span></div>
         <div class="combo-item"><span class="combo-keys">E + I</span><span class="combo-result">) $</span><span class="combo-layers">D N C</span></div>
         <div class="combo-item"><span class="combo-keys">N + E</span><span class="combo-result">Prev Tab</span><span class="combo-layers">NAV</span></div>
@@ -789,27 +726,29 @@
 <!-- LEADER KEY -->
 <!-- ============================================ -->
 <div style="margin-top: 24px;">
-  <h2 style="background: #bc8cff22; color: var(--accent-purple); border: 1px solid #bc8cff44; display: inline-block; padding: 6px 12px; border-radius: 6px;">Leader Key Sequences (LH2 tap, then type sequence)</h2>
+  <h2 style="background: #bc8cff22; color: var(--accent-purple); border: 1px solid #bc8cff44; display: inline-block; padding: 6px 12px; border-radius: 6px;">Leader Key Sequences (LH1 tap, then type sequence)</h2>
   <p style="color: var(--text-dim); margin: 8px 0 12px; font-size: 11px;">Hold Shift before Leader for uppercase variants. Sequences use Colemak-DH letter positions.</p>
 
   <div class="grid-2col">
     <div class="card">
-      <h3>French Accented Characters</h3>
+      <h3>French Accents &amp; Ligatures</h3>
       <div class="leader-grid">
-        <div class="leader-item"><span class="leader-seq">A</span><span class="leader-out">a/A</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C A</span><span class="leader-out">a/A</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">S</span><span class="leader-out">c/C</span><span class="leader-desc">cedilla</span></div>
-        <div class="leader-item"><span class="leader-seq">E</span><span class="leader-out">e/E</span><span class="leader-desc">acute</span></div>
-        <div class="leader-item"><span class="leader-seq">G E</span><span class="leader-out">e/E</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C E</span><span class="leader-out">e/E</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T E</span><span class="leader-out">e/E</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">C I</span><span class="leader-out">i/I</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T I</span><span class="leader-out">i/I</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">O</span><span class="leader-out">o/O</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">U</span><span class="leader-out">u/U</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C U</span><span class="leader-out">u/U</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T U</span><span class="leader-out">u/U</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">Y</span><span class="leader-out">y/Y</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">A</span><span class="leader-out">à/À</span><span class="leader-desc">grave</span></div>
+        <div class="leader-item"><span class="leader-seq">C A</span><span class="leader-out">â/Â</span><span class="leader-desc">circumflex</span></div>
+        <div class="leader-item"><span class="leader-seq">S</span><span class="leader-out">ç/Ç</span><span class="leader-desc">cedilla</span></div>
+        <div class="leader-item"><span class="leader-seq">E</span><span class="leader-out">é/É</span><span class="leader-desc">acute</span></div>
+        <div class="leader-item"><span class="leader-seq">G E</span><span class="leader-out">è/È</span><span class="leader-desc">grave</span></div>
+        <div class="leader-item"><span class="leader-seq">C E</span><span class="leader-out">ê/Ê</span><span class="leader-desc">circumflex</span></div>
+        <div class="leader-item"><span class="leader-seq">T E</span><span class="leader-out">ë/Ë</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">C I</span><span class="leader-out">î/Î</span><span class="leader-desc">circumflex</span></div>
+        <div class="leader-item"><span class="leader-seq">T I</span><span class="leader-out">ï/Ï</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">O</span><span class="leader-out">ô/Ô</span><span class="leader-desc">circumflex</span></div>
+        <div class="leader-item"><span class="leader-seq">G U</span><span class="leader-out">ù/Ù</span><span class="leader-desc">grave</span></div>
+        <div class="leader-item"><span class="leader-seq">C U</span><span class="leader-out">û/Û</span><span class="leader-desc">circumflex</span></div>
+        <div class="leader-item"><span class="leader-seq">T U</span><span class="leader-out">ü/Ü</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">Y</span><span class="leader-out">ÿ/Ÿ</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">L A</span><span class="leader-out">æ/Æ</span><span class="leader-desc">ligature</span></div>
+        <div class="leader-item"><span class="leader-seq">L O</span><span class="leader-out">œ/Œ</span><span class="leader-desc">ligature</span></div>
       </div>
     </div>
     <div class="card">
@@ -835,22 +774,22 @@
       <h3>Thumb Key Behaviors</h3>
       <table>
         <tr><th>Key</th><th>Tap</th><th>Shift+Tap</th><th>Hold</th></tr>
-        <tr><td>LH2</td><td>Leader key</td><td>Shift + Leader</td><td>--</td></tr>
-        <tr><td>LH1</td><td>Ctrl+Space (tmux)</td><td>SmartNum (numword)</td><td>NUM layer</td></tr>
-        <tr><td>LH0</td><td>Space</td><td>. + Space + Shift</td><td>NAV layer</td></tr>
-        <tr><td>RH0</td><td>Return</td><td>--</td><td>FN layer</td></tr>
-        <tr><td>RH1</td><td>Backspace</td><td>Delete</td><td>--</td></tr>
-        <tr><td>RH2</td><td>sl GAME (one-shot)</td><td>tog FN</td><td>GAME layer</td></tr>
+        <tr><td>LH2</td><td>App launcher (Ctrl+Alt+Shift+Space)</td><td>&mdash;</td><td>Media layer</td></tr>
+        <tr><td>LH1</td><td>Accent leader</td><td>Uppercase accents / Ctrl: num-word</td><td>NUM layer</td></tr>
+        <tr><td>LH0</td><td>Space</td><td>Ditto / Ctrl: . + Space + Shift</td><td>NAV layer</td></tr>
+        <tr><td>RH0</td><td>Return (Shift+Enter passes through)</td><td>&mdash;</td><td>HERDR layer</td></tr>
+        <tr><td>RH1</td><td>Backspace</td><td>Delete</td><td>&mdash; (so it auto-repeats)</td></tr>
+        <tr><td>RH2</td><td>caps-word</td><td>CapsLock / Ctrl: lock FN</td><td>FN layer</td></tr>
       </table>
     </div>
     <div class="card">
       <h3>Smart Layers</h3>
       <table>
         <tr><th>Feature</th><th>Activation</th><th>Deactivation</th></tr>
-        <tr><td>NumWord</td><td>LH1 shift+tap</td><td>Auto on non-number key</td></tr>
-        <tr><td>CapsWord</td><td>P+F combo (shift)</td><td>Auto on non-alpha key</td></tr>
-        <tr><td>Smart Mouse</td><td>RB5 key</td><td>Auto on non-mouse key</td></tr>
-        <tr><td>GAME (one-shot)</td><td>RH2 tap</td><td>After one keypress</td></tr>
+        <tr><td>NumWord</td><td>LH1 ctrl+tap</td><td>Auto on non-number key</td></tr>
+        <tr><td>CapsWord</td><td>RH2 tap</td><td>Auto on non-alpha key</td></tr>
+        <tr><td>FN lock</td><td>RH2 ctrl+tap</td><td>RH2 ctrl+tap again, or Esc combo (R+S)</td></tr>
+        <tr><td>Media</td><td>LH2 hold</td><td>Release LH2</td></tr>
       </table>
     </div>
     <div class="card">
@@ -866,12 +805,12 @@
       <h3>Outer Column (all layers via macro)</h3>
       <table>
         <tr><th>Pos</th><th>Key</th><th>Action</th></tr>
-        <tr><td>LT5</td><td>sl MED</td><td>Sticky media layer</td></tr>
-        <tr><td>LM5</td><td>Launcher</td><td>Ctrl+Alt+Shift+Space</td></tr>
-        <tr><td>LB5</td><td>tog COL</td><td>Toggle QWERTY/Colemak</td></tr>
-        <tr><td>RT5</td><td>PassMgr</td><td>Ctrl+Alt+Shift+P</td></tr>
-        <tr><td>RM5</td><td>Clipboard</td><td>Ctrl+Alt+Shift+C (Ditto)</td></tr>
-        <tr><td>RB5</td><td>Smart Mouse</td><td>Tri-state mouse toggle</td></tr>
+        <tr><td>LT5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
+        <tr><td>LM5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
+        <tr><td>LB5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
+        <tr><td>RT5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
+        <tr><td>RM5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
+        <tr><td>RB5</td><td>none</td><td>Unassigned &mdash; outer column is empty on every layer</td></tr>
       </table>
     </div>
   </div>

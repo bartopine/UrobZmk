@@ -15,20 +15,24 @@
     };
 
 /* Frenchies */
-ZMK_LEADER_SEQUENCE(fr_a_grave,       &fr_a_grave,         A)       // à/À
-ZMK_LEADER_SEQUENCE(fr_a_circumflex,  &fr_a_circumflex,    C A)     // â/Â
-ZMK_LEADER_SEQUENCE(fr_c_cedilla,     &fr_c_cedilla,       S)       // ç/Ç
-ZMK_LEADER_SEQUENCE(fr_e_acute,       &fr_e_acute,         E)       // é/É
-ZMK_LEADER_SEQUENCE(fr_e_grave,       &fr_e_grave,         G E)     // è/È
-ZMK_LEADER_SEQUENCE(fr_e_circumflex,  &fr_e_circumflex,    C E)     // ê/Ê
-ZMK_LEADER_SEQUENCE(fr_e_diaeresis,   &fr_e_diaeresis,     T E)     // ë/Ë
-ZMK_LEADER_SEQUENCE(fr_i_circumflex,  &fr_i_circumflex,    C I)     // î/Î
-ZMK_LEADER_SEQUENCE(fr_i_diaeresis,   &fr_i_diaeresis,     T I)     // ï/Ï
-ZMK_LEADER_SEQUENCE(fr_o_circumflex,  &fr_o_circumflex,    O)       // ô/Ô
-ZMK_LEADER_SEQUENCE(fr_u_grave,       &fr_u_grave,         U)       // ù/Ù
-ZMK_LEADER_SEQUENCE(fr_u_circumflex,  &fr_u_circumflex,    C U)     // û/Û
-ZMK_LEADER_SEQUENCE(fr_u_diaeresis,   &fr_u_diaeresis,     T U)     // ü/Ü
-ZMK_LEADER_SEQUENCE(fr_y_diaeresis,   &fr_y_diaeresis,     Y)       // ÿ/Ÿ
+ZMK_LEADER_SEQUENCE(fr_a_grave,       &uc UC_FR_A_GRAVE,       A)       // à/À
+ZMK_LEADER_SEQUENCE(fr_a_circumflex,  &uc UC_FR_A_CIRCUMFLEX,  C A)     // â/Â
+ZMK_LEADER_SEQUENCE(fr_c_cedilla,     &uc UC_FR_C_CEDILLA,     S)       // ç/Ç
+ZMK_LEADER_SEQUENCE(fr_e_acute,       &uc UC_FR_E_ACUTE,       E)       // é/É
+ZMK_LEADER_SEQUENCE(fr_e_grave,       &uc UC_FR_E_GRAVE,       G E)     // è/È
+ZMK_LEADER_SEQUENCE(fr_e_circumflex,  &uc UC_FR_E_CIRCUMFLEX,  C E)     // ê/Ê
+ZMK_LEADER_SEQUENCE(fr_e_diaeresis,   &uc UC_FR_E_DIAERESIS,   T E)     // ë/Ë
+ZMK_LEADER_SEQUENCE(fr_i_circumflex,  &uc UC_FR_I_CIRCUMFLEX,  C I)     // î/Î
+ZMK_LEADER_SEQUENCE(fr_i_diaeresis,   &uc UC_FR_I_DIAERESIS,   T I)     // ï/Ï
+ZMK_LEADER_SEQUENCE(fr_o_circumflex,  &uc UC_FR_O_CIRCUMFLEX,  O)       // ô/Ô
+ZMK_LEADER_SEQUENCE(fr_u_grave,       &uc UC_FR_U_GRAVE,       G U)     // ù/Ù
+ZMK_LEADER_SEQUENCE(fr_u_circumflex,  &uc UC_FR_U_CIRCUMFLEX,  C U)     // û/Û
+ZMK_LEADER_SEQUENCE(fr_u_diaeresis,   &uc UC_FR_U_DIAERESIS,   T U)     // ü/Ü
+ZMK_LEADER_SEQUENCE(fr_y_diaeresis,   &uc UC_FR_Y_DIAERESIS,   Y)       // ÿ/Ÿ
+
+/* Ligatures — L for "ligature". A E / O E would nest under bare A / O. */
+ZMK_LEADER_SEQUENCE(fr_ae,            &uc UC_FR_AE,            L A)     // æ/Æ
+ZMK_LEADER_SEQUENCE(fr_oe,            &uc UC_FR_OE,            L O)     // œ/Œ
 
 // BLE and USB
 #ifdef CONFIG_WIRELESS

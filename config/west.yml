@@ -27,6 +27,8 @@ manifest:
       url-base: https://github.com/urob
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: am
+      url-base: https://github.com/am
 
   projects:
     - name: zmk
@@ -50,6 +52,10 @@ manifest:
     - name: zmk-unicode
       path: modules/zmk/unicode
       revision: a1ee16236de5f912a57cd4fe619b0d63b94ea9e5 # main (2026-11-09)
+    - name: nice-view-strata
+      remote: am
+      path: modules/zmk/nice-view-strata
+      revision: c5cf2988b22a144b98b0aeaf872acd371ba7c29c # main (2026-11-23)
 
     # Avoid downloading GBs of unused Zephyr modules. Remove this section to
     # restore the default (needed for less common hardware).

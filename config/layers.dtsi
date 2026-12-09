@@ -98,15 +98,16 @@ ZMK_BASE_LAYER(Herdr,
 //                                          ╰─────────────┴─────────────╯ ╰─────────────┴─────────────╯
 )
 
-/* Herdr+Num — prefixed digits, active while LH1 and RH0 are both held */
+/* Herdr+Nav — NAV arrows behind the herdr prefix, active while LH0 and RH0 are both held.
+   Left home row holds plain mods: bare arrow = pane, shift = tab, ctrl = workspace, alt = move. */
 
-ZMK_BASE_LAYER(HdNum,
+ZMK_BASE_LAYER(HdNav,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
-    ___           &hd N7        &hd N8        &hd N9        ___         ,   ___           &hd N7        &hd N8        &hd N9        ___         ,
+    &none         &none         &none         &none         &none       ,   &none         &none         &none         &none         &none       ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    &hd N0        &hd N4        &hd N5        &hd N6        ___         ,   &hd N0        &hd N4        &hd N5        &hd N6        ___         ,
+    &kp LGUI      &kp LALT      &kp LSHFT     &kp LCTRL     &none       ,   &hd LEFT      &hd DOWN      &hd UP        &hd RIGHT     &none       ,
 //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
-    ___           &hd N1        &hd N2        &hd N3        ___         ,   ___           &hd N1        &hd N2        &hd N3        ___         ,
+    &none         &none         &none         &none         &none       ,   &none         &none         &none         &none         &none       ,
 //╰─────────────┼─────────────┴─────────────┼─────────────┼─────────────┤ ├─────────────┼─────────────┼─────────────┴───────────────────────────╯
                                               ___           ___         ,   ___           ___
 //                                          ╰─────────────┴─────────────╯ ╰─────────────┴─────────────╯

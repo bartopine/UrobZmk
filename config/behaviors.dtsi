@@ -61,8 +61,9 @@ ZMK_HOLD_TAP(mt_end, bindings = <&masked_end>, <&kp>; MT_CORE)
 
 /* Herdr prefix — sends C-b then the parameterized key. */
 
-// Mask shift so a held shift can't turn the prefix into C-S-b.
-MASK_MODS(hd_prefix, (MOD_LSFT|MOD_RSFT), &kp LC(B))
+// Mask shift, alt and gui so a held mod reaches only the key after the prefix
+// (C-b then S-/C-/A-<key>), never the prefix itself (C-S-b, C-A-b).
+MASK_MODS(hd_prefix, (MOD_LSFT|MOD_RSFT|MOD_LALT|MOD_RALT|MOD_LGUI|MOD_RGUI), &kp LC(B))
 
 ZMK_MACRO_ONE_PARAM(hd,
     bindings = <&hd_prefix>, <&macro_param_1to1>, <&kp MACRO_PLACEHOLDER>;
@@ -138,5 +139,5 @@ ZMK_HOLD_TAP(rh2_ht, bindings = <&mo>, <&rh2_tap>; flavor = "balanced";
 // Exits a locked FN layer and passes Esc through.
 ZMK_MACRO(esc_fn, bindings = <&tog FN &kp ESC>;)
 
-/* Holding both LH1 (NUM) and RH0 (HERDR) exposes prefixed digits. */
-ZMK_CONDITIONAL_LAYER(hd_num, HERDR NUM, HDNUM)
+/* Holding both LH0 (NAV) and RH0 (HERDR) turns the NAV arrows into prefixed arrows. */
+ZMK_CONDITIONAL_LAYER(hd_nav, HERDR NAV, HDNAV)

@@ -6,7 +6,7 @@
 #define NUM 3
 #define MED 4
 #define HERDR 5
-#define HDNUM 6
+#define HDNAV 6
 
 #define ___ &trans
 

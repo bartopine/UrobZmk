@@ -517,10 +517,10 @@
   </div>
   <div class="row">
     <div class="key outer"><div class="main">&mdash;</div></div>
-    <div class="key"><div class="main">Boot</div></div>
-    <div class="key"><div class="main">Reset</div></div>
-    <div class="key"><div class="main">BT Clr</div></div>
-    <div class="key"><div class="main">ClrAll</div></div>
+    <div class="key trans"><div class="main">&mdash;</div></div>
+    <div class="key trans"><div class="main">&mdash;</div></div>
+    <div class="key"><div class="main">BT Clr</div><div class="hold">hold: 1 s</div></div>
+    <div class="key trans"><div class="main">&mdash;</div></div>
     <div class="key trans"><div class="main">trans</div></div>
     <div class="split-gap"></div>
     <div class="key trans"><div class="main">trans</div></div>
@@ -732,21 +732,27 @@
   <div class="grid-2col">
     <div class="card">
       <h3>French Accents &amp; Ligatures</h3>
+      <p style="color: var(--text-dim); margin: 0 0 8px; font-size: 11px;">Bare letter = its most common accent. G = grave, H = circumflex (hat), T = tréma, L = ligature, then the letter.</p>
       <div class="leader-grid">
-        <div class="leader-item"><span class="leader-seq">A</span><span class="leader-out">à/À</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C A</span><span class="leader-out">â/Â</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">S</span><span class="leader-out">ç/Ç</span><span class="leader-desc">cedilla</span></div>
+        <div class="leader-item"><span class="leader-seq">A</span><span class="leader-out">à/À</span><span class="leader-desc">most common a</span></div>
+        <div class="leader-item"><span class="leader-seq">C</span><span class="leader-out">ç/Ç</span><span class="leader-desc">cedilla</span></div>
         <div class="leader-item"><span class="leader-seq">E</span><span class="leader-out">é/É</span><span class="leader-desc">acute</span></div>
+        <div class="leader-item"><span class="leader-seq">I</span><span class="leader-out">î/Î</span><span class="leader-desc">most common i</span></div>
+        <div class="leader-item"><span class="leader-seq">O</span><span class="leader-out">ô/Ô</span><span class="leader-desc">most common o</span></div>
+        <div class="leader-item"><span class="leader-seq">U</span><span class="leader-out">ù/Ù</span><span class="leader-desc">most common u</span></div>
+        <div class="leader-item"><span class="leader-seq">Y</span><span class="leader-out">ÿ/Ÿ</span><span class="leader-desc">most common y</span></div>
+        <div class="leader-item"><span class="leader-seq">G A</span><span class="leader-out">à/À</span><span class="leader-desc">grave</span></div>
         <div class="leader-item"><span class="leader-seq">G E</span><span class="leader-out">è/È</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C E</span><span class="leader-out">ê/Ê</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T E</span><span class="leader-out">ë/Ë</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">C I</span><span class="leader-out">î/Î</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T I</span><span class="leader-out">ï/Ï</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">O</span><span class="leader-out">ô/Ô</span><span class="leader-desc">circumflex</span></div>
         <div class="leader-item"><span class="leader-seq">G U</span><span class="leader-out">ù/Ù</span><span class="leader-desc">grave</span></div>
-        <div class="leader-item"><span class="leader-seq">C U</span><span class="leader-out">û/Û</span><span class="leader-desc">circumflex</span></div>
-        <div class="leader-item"><span class="leader-seq">T U</span><span class="leader-out">ü/Ü</span><span class="leader-desc">diaeresis</span></div>
-        <div class="leader-item"><span class="leader-seq">Y</span><span class="leader-out">ÿ/Ÿ</span><span class="leader-desc">diaeresis</span></div>
+        <div class="leader-item"><span class="leader-seq">H A</span><span class="leader-out">â/Â</span><span class="leader-desc">circumflex (hat)</span></div>
+        <div class="leader-item"><span class="leader-seq">H E</span><span class="leader-out">ê/Ê</span><span class="leader-desc">circumflex (hat)</span></div>
+        <div class="leader-item"><span class="leader-seq">H I</span><span class="leader-out">î/Î</span><span class="leader-desc">circumflex (hat)</span></div>
+        <div class="leader-item"><span class="leader-seq">H O</span><span class="leader-out">ô/Ô</span><span class="leader-desc">circumflex (hat)</span></div>
+        <div class="leader-item"><span class="leader-seq">H U</span><span class="leader-out">û/Û</span><span class="leader-desc">circumflex (hat)</span></div>
+        <div class="leader-item"><span class="leader-seq">T E</span><span class="leader-out">ë/Ë</span><span class="leader-desc">tréma</span></div>
+        <div class="leader-item"><span class="leader-seq">T I</span><span class="leader-out">ï/Ï</span><span class="leader-desc">tréma</span></div>
+        <div class="leader-item"><span class="leader-seq">T U</span><span class="leader-out">ü/Ü</span><span class="leader-desc">tréma</span></div>
+        <div class="leader-item"><span class="leader-seq">T Y</span><span class="leader-out">ÿ/Ÿ</span><span class="leader-desc">tréma</span></div>
         <div class="leader-item"><span class="leader-seq">L A</span><span class="leader-out">æ/Æ</span><span class="leader-desc">ligature</span></div>
         <div class="leader-item"><span class="leader-seq">L O</span><span class="leader-out">œ/Œ</span><span class="leader-desc">ligature</span></div>
       </div>
@@ -754,8 +760,7 @@
     <div class="card">
       <h3>System Commands</h3>
       <div class="leader-grid">
-        <div class="leader-item"><span class="leader-seq">U S B</span><span class="leader-out">USB</span><span class="leader-desc">switch output</span></div>
-        <div class="leader-item"><span class="leader-seq">B L E</span><span class="leader-out">BLE</span><span class="leader-desc">switch output</span></div>
+        <div class="leader-item"><span class="leader-seq">B T C L R</span><span class="leader-out">Clear all BT</span><span class="leader-desc">forget every pairing</span></div>
         <div class="leader-item"><span class="leader-seq">R E S E T</span><span class="leader-out">Reset</span><span class="leader-desc">sys reset</span></div>
         <div class="leader-item"><span class="leader-seq">B O O T</span><span class="leader-out">Boot</span><span class="leader-desc">bootloader</span></div>
       </div>

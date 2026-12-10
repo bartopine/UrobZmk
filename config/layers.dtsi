@@ -99,7 +99,8 @@ ZMK_BASE_LAYER(Herdr,
 )
 
 /* Herdr+Nav — NAV arrows behind the herdr prefix, active while LH0 and RH0 are both held.
-   Left home row holds plain mods: bare arrow = pane, shift = tab, ctrl = workspace, alt = move. */
+   Left home row holds plain mods: bare = workspace (Up/Down) / tab (Left/Right),
+   Shift = agents panel (Up/Down), Ctrl = pane, Alt = reposition workspace/tab. */
 
 ZMK_BASE_LAYER(HdNav,
 //╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮ ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
